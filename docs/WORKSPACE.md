@@ -5,7 +5,7 @@
 - この編集元: `D:\2file\projects\tools\lock-and-run`
 - ソースの基準: `origin/main` / `b10ac11b8ee6b41dfa8eb5e2d21453aad63e9ba4`
 - 整理ブランチ: `work/repository-organization-20261227`
-- 新規cloneの復元ブランチ: `main`
+- 新規cloneの復元ブランチ: `work/repository-organization-20261227`
 - GitHub既定ブランチ: `main`
 
 GitHub公開ソースと配布案内。v0.3.0。
