@@ -1,3 +1,6 @@
+<!-- workspace-link-20261227 -->
+現在の作業場所と公開・開発の区別: [作業ガイド](docs/WORKSPACE.md)。
+
 # Lock & Run
 
 [![Build and test](https://github.com/tatsukichiba/lock-and-run/actions/workflows/dotnet-build.yml/badge.svg)](https://github.com/tatsukichiba/lock-and-run/actions/workflows/dotnet-build.yml)
